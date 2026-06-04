@@ -1,0 +1,60 @@
+$date
+	Thu Jun 04 17:07:46 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testbench $end
+$var wire 3 ! out [2:0] $end
+$var reg 8 " a [7:0] $end
+$scope module uut $end
+$var wire 8 # a [7:0] $end
+$var reg 3 $ out [2:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#10
+b1 "
+b1 #
+#20
+b11 "
+b11 #
+#30
+b1 !
+b1 $
+b110 "
+b110 #
+#40
+b100 !
+b100 $
+b1010000 "
+b1010000 #
+#50
+b0 !
+b0 $
+b10101 "
+b10101 #
+#60
+b11 !
+b11 $
+b111000 "
+b111000 #
+#70
+b1111000 "
+b1111000 #
+#80
+b0 !
+b0 $
+b11111111 "
+b11111111 #
+#90
